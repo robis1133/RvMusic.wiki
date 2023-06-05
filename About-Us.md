@@ -1,0 +1,1 @@
+Šis projekts tiek veidots DevOps kursa ietvarā.
